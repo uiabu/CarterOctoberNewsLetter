@@ -112,6 +112,24 @@
         -webkit-text-fill-color: #ffffff !important;
       }
 
+      .bg-section-top {
+        background-color: #2b1b12 !important;
+        background-image: url('https://bayshore.nyc3.cdn.digitaloceanspaces.com/Email_Template/happy-thanksgiving-bg-top.png') !important;
+        background-position: top center !important;
+        background-repeat: no-repeat !important;
+        background-size: cover !important;
+        -webkit-background-size: cover !important;
+      }
+
+      .bg-section-bottom {
+        background-color: #2b1b12 !important;
+        background-image: url('https://bayshore.nyc3.cdn.digitaloceanspaces.com/Email_Template/happy-thanksgiving-bg-bottom.png') !important;
+        background-position: top center !important;
+        background-repeat: no-repeat !important;
+        background-size: cover !important;
+        -webkit-background-size: cover !important;
+      }
+
       .script-from {
         color: rgba(255, 255, 255, 0.95) !important;
         -webkit-text-fill-color: rgba(255, 255, 255, 0.95) !important;
@@ -203,6 +221,19 @@
       color: #1a4d3f !important;
     }
 
+    [data-ogsc] .bg-section-top {
+      background-image: url('https://bayshore.nyc3.cdn.digitaloceanspaces.com/Email_Template/happy-thanksgiving-bg-top.png') !important;
+    }
+
+    [data-ogsc] .bg-section-bottom {
+      background-image: url('https://bayshore.nyc3.cdn.digitaloceanspaces.com/Email_Template/happy-thanksgiving-bg-bottom.png') !important;
+    }
+
+    [data-ogsb] .bg-section-top,
+    [data-ogsb] .bg-section-bottom {
+      background-color: #2b1b12 !important;
+    }
+
     [data-ogsb] .logo-banner {
       background-color: rgba(216, 166, 84, 0.70) !important;
     }
@@ -225,6 +256,22 @@
 
     /* Mobile Responsive Rules */
     @media screen and (max-width: 600px) {
+      .bg-section-top {
+        background-image: url('https://bayshore.nyc3.cdn.digitaloceanspaces.com/Email_Template/happy-thanksgiving-bg-top.png') !important;
+        background-position: top center !important;
+        background-repeat: no-repeat !important;
+        background-size: cover !important;
+        -webkit-background-size: cover !important;
+      }
+
+      .bg-section-bottom {
+        background-image: url('https://bayshore.nyc3.cdn.digitaloceanspaces.com/Email_Template/happy-thanksgiving-bg-bottom.png') !important;
+        background-position: top center !important;
+        background-repeat: no-repeat !important;
+        background-size: cover !important;
+        -webkit-background-size: cover !important;
+      }
+
       .email-container {
         width: 100% !important;
         max-width: 100% !important;
@@ -335,13 +382,13 @@
           <!-- TOP SECTION (HEADER + GREETING CARD + TURKEY)  -->
           <!-- ============================================== -->
           <tr>
-            <td align="center"
+            <td align="center" class="bg-section-top"
               background="https://bayshore.nyc3.cdn.digitaloceanspaces.com/Email_Template/happy-thanksgiving-bg-top.png"
-              style="background-image: linear-gradient(rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.2)), url('https://bayshore.nyc3.cdn.digitaloceanspaces.com/Email_Template/happy-thanksgiving-bg-top.png'); background-position: top center; background-repeat: no-repeat; background-size: cover; -webkit-background-size: cover; background-color: #ffffff; padding: 0;">
+              style="background-color: #2b1b12; background-image: url('https://bayshore.nyc3.cdn.digitaloceanspaces.com/Email_Template/happy-thanksgiving-bg-top.png'); background-position: top center; background-repeat: no-repeat; background-size: cover; -webkit-background-size: cover; padding: 0;">
 
               <!--[if gte mso 9]>
               <v:rect xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false" style="width:600px; height:780px;">
-                <v:fill type="frame" src="https://bayshore.nyc3.cdn.digitaloceanspaces.com/Email_Template/happy-thanksgiving-bg-top.png" color="#ffffff" />
+                <v:fill type="frame" src="https://bayshore.nyc3.cdn.digitaloceanspaces.com/Email_Template/happy-thanksgiving-bg-top.png" color="#2b1b12" />
                 <v:textbox inset="0,0,0,0">
               <![endif]-->
 
@@ -368,7 +415,7 @@
                   <td align="center"
                     style="-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; box-sizing: border-box; padding: 0 10px 15px 10px; mso-table-lspace: 0pt; mso-table-rspace: 0pt;">
                     <h1 class="title-thanksgiving"
-                      style="-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; box-sizing: border-box; margin: 0; font-family: 'Montserrat', Arial, Helvetica, sans-serif; font-size: 68px; font-weight: 600; color: #ffffff; letter-spacing: 2.5px; text-transform: uppercase; line-height: 1.02; text-align: center; text-shadow: -2px -2px 0px rgba(33, 24, 17, 0.85), -4px -4px 0px rgba(33, 24, 17, 0.85), -8px -8px 3px rgba(59, 43, 32, 0.45);">
+                      style="-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; box-sizing: border-box; margin: 0; font-family: 'Montserrat', Arial, Helvetica, sans-serif; font-size: 65px; font-weight: 600; color: #ffffff; letter-spacing: 2.5px; text-transform: uppercase; line-height: 1.02; text-align: center; text-shadow: -2px -2px 0px rgba(33, 24, 17, 0.85), -4px -4px 0px rgba(33, 24, 17, 0.85), -8px -8px 3px rgba(59, 43, 32, 0.45);">
                       THANKSGIVING
                     </h1>
                   </td>
@@ -492,13 +539,13 @@
           <!-- BOTTOM SECTION (LOCAL EVENTS + WOOD TABLE)     -->
           <!-- ============================================== -->
           <tr>
-            <td align="center"
+            <td align="center" class="bg-section-bottom"
               background="https://bayshore.nyc3.cdn.digitaloceanspaces.com/Email_Template/happy-thanksgiving-bg-bottom.png"
-              style="background-image: linear-gradient(rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.2)), url('https://bayshore.nyc3.cdn.digitaloceanspaces.com/Email_Template/happy-thanksgiving-bg-bottom.png'); background-position: top center; background-repeat: no-repeat; background-size: cover; -webkit-background-size: cover; background-color: #ffffff; padding: 60px 0 0 0;">
+              style="background-color: #2b1b12; background-image: url('https://bayshore.nyc3.cdn.digitaloceanspaces.com/Email_Template/happy-thanksgiving-bg-bottom.png'); background-position: top center; background-repeat: no-repeat; background-size: cover; -webkit-background-size: cover; padding: 60px 0 0 0;">
 
               <!--[if gte mso 9]>
               <v:rect xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false" style="width:600px; height:1001px;">
-                <v:fill type="frame" src="https://bayshore.nyc3.cdn.digitaloceanspaces.com/Email_Template/happy-thanksgiving-bg-bottom.png" color="#ffffff" />
+                <v:fill type="frame" src="https://bayshore.nyc3.cdn.digitaloceanspaces.com/Email_Template/happy-thanksgiving-bg-bottom.png" color="#2b1b12" />
                 <v:textbox inset="0,0,0,0">
               <![endif]-->
 
