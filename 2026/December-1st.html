@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" style="color-scheme: light only;">
 
 <head>
   <meta charset="UTF-8" />
@@ -7,7 +7,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="x-apple-disable-message-reformatting" />
   <meta name="format-detection" content="telephone=no, date=no, address=no, email=no" />
-  <meta name="color-scheme" content="light" />
+  <meta name="color-scheme" content="light only" />
   <meta name="supported-color-schemes" content="light" />
   <title>Carter December Newsletter</title>
   <style type="text/css">
@@ -35,7 +35,7 @@
       padding: 0;
       width: 100% !important;
       height: 100% !important;
-      background-color: #f6f9fc;
+      background-color: #F6EFD7;
       font-family: "Inter", Helvetica, Arial, sans-serif;
     }
 
@@ -104,6 +104,203 @@
     .event-date span {
       color: #b11108 !important;
       text-decoration: none !important;
+    }
+
+
+
+    :root,
+    html,
+    body {
+      color-scheme: light only !important;
+      supported-color-schemes: light !important;
+      forced-color-adjust: none !important;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    .dm-text-white,
+    .news-title,
+    .news-desc {
+      color: #ffffff !important;
+    }
+
+    .dm-bg {
+      background-color: #F6EFD7 !important;
+      background-image: linear-gradient(#F6EFD7, #F6EFD7) !important;
+    }
+
+    .dm-primary-card {
+      background-color: #C76563 !important;
+      background-image: linear-gradient(#C76563, #C76563) !important;
+    }
+
+    .dm-white-card {
+      background-color: #ffffff !important;
+      background-image: linear-gradient(#ffffff, #ffffff) !important;
+    }
+
+    .dm-btn-primary {
+      background-color: #C76563 !important;
+      background-image: linear-gradient(#C76563, #C76563) !important;
+    }
+
+    .dm-text-dark {
+      color: #174E3D !important;
+    }
+
+    .dm-text-muted {
+      color: #A3A88A !important;
+    }
+
+    @media (prefers-color-scheme: dark) {
+
+      :root,
+      html,
+      body,
+      .dm-bg,
+      .email-bg {
+        background-color: #F6EFD7 !important;
+        background-image: linear-gradient(#F6EFD7, #F6EFD7) !important;
+      }
+
+      .email-container {
+        background-color: #AAAD94 !important;
+        background-image: linear-gradient(90deg, #A3A88A 0%, #AAAD94 40%, #E7CEA8 100%) !important;
+      }
+
+      .dm-primary-card,
+      .news-card,
+      .dm-btn-primary {
+        background-color: #C76563 !important;
+        background-image: linear-gradient(#C76563, #C76563) !important;
+      }
+
+      .dm-review-card {
+        border-color: #ffffff !important;
+      }
+
+      .dm-btn-primary,
+      .dm-btn-primary a {
+        border-color: #C76563 !important;
+      }
+
+      .dm-white-card {
+        background-color: #ffffff !important;
+        background-image: linear-gradient(#ffffff, #ffffff) !important;
+      }
+
+      .dm-divider {
+        background-color: #ffffff !important;
+        background-image: linear-gradient(#ffffff, #ffffff) !important;
+      }
+
+      .dm-primary-card,
+      .dm-primary-card td,
+      .dm-primary-card span,
+      .dm-primary-card strong,
+      .dm-primary-card a,
+      .dm-primary-card font,
+      .news-card,
+      .news-card td,
+      .news-card span,
+      .news-card strong,
+      .read-more-btn,
+      .read-more-btn span,
+      .footer-col,
+      .footer-col a,
+      .footer-col span,
+      .footer-col font,
+      .dm-text-white,
+      .news-title,
+      .news-desc {
+        color: #ffffff !important;
+      }
+
+      .dm-text-dark {
+        color: #174E3D !important;
+      }
+
+      .dm-border-dark {
+        border-bottom-color: #174E3D !important;
+      }
+
+      .dm-event-divider {
+        border-bottom-color: rgba(0, 0, 0, 0.12) !important;
+      }
+
+      .dm-text-muted {
+        color: #A3A88A !important;
+      }
+
+      .event-date,
+      .event-date span,
+      .event-date a {
+        color: #b11108 !important;
+      }
+    }
+
+    /* Outlook.com & Outlook App Dark Mode Locks */
+    [data-ogsb] body,
+    [data-ogsb] .dm-bg,
+    [data-ogsb] .email-bg {
+      background-color: #F6EFD7 !important;
+      background-image: linear-gradient(#F6EFD7, #F6EFD7) !important;
+    }
+
+    [data-ogsb] .email-container {
+      background-color: #AAAD94 !important;
+      background-image: linear-gradient(90deg, #A3A88A 0%, #AAAD94 40%, #E7CEA8 100%) !important;
+    }
+
+    [data-ogsb] .dm-primary-card,
+    [data-ogsb] .news-card,
+    [data-ogsb] .dm-btn-primary {
+      background-color: #C76563 !important;
+      background-image: linear-gradient(#C76563, #C76563) !important;
+    }
+
+    [data-ogsb] .dm-white-card {
+      background-color: #ffffff !important;
+      background-image: linear-gradient(#ffffff, #ffffff) !important;
+    }
+
+    [data-ogsb] .dm-divider {
+      background-color: #ffffff !important;
+      background-image: linear-gradient(#ffffff, #ffffff) !important;
+    }
+
+    [data-ogsc] .dm-primary-card,
+    [data-ogsc] .dm-primary-card td,
+    [data-ogsc] .dm-primary-card span,
+    [data-ogsc] .dm-primary-card strong,
+    [data-ogsc] .news-card,
+    [data-ogsc] .news-card td,
+    [data-ogsc] .news-card span,
+    [data-ogsc] .news-card strong,
+    [data-ogsc] .read-more-btn,
+    [data-ogsc] .read-more-btn span,
+    [data-ogsc] .footer-col,
+    [data-ogsc] .footer-col a,
+    [data-ogsc] .footer-col span,
+    [data-ogsc] .footer-col font,
+    [data-ogsc] .dm-text-white,
+    [data-ogsc] .news-title,
+    [data-ogsc] .news-desc {
+      color: #ffffff !important;
+    }
+
+    [data-ogsc] .dm-text-dark {
+      color: #174E3D !important;
+    }
+
+    [data-ogsc] .dm-text-muted {
+      color: #A3A88A !important;
+    }
+
+    [data-ogsc] .event-date,
+    [data-ogsc] .event-date span,
+    [data-ogsc] .event-date a {
+      color: #b11108 !important;
     }
 
     /* Mobile Responsive Styles - Exactly as original */
@@ -311,7 +508,8 @@
   <!--<![endif]-->
 </head>
 
-<body style="margin: 0; padding: 0; background-color: #f6f9fc">
+<body class="body dm-bg"
+  style="margin: 0; padding: 0; color-scheme: light only; forced-color-adjust: none; background-color: #F6EFD7; background-image: linear-gradient(#F6EFD7, #F6EFD7);">
   <!--[if !mso]><!-->
   <style type="text/css">
     /* Core Resets */
@@ -338,7 +536,7 @@
       padding: 0;
       width: 100% !important;
       height: 100% !important;
-      background-color: #f6f9fc;
+      background-color: #F6EFD7;
       font-family: "Inter", Helvetica, Arial, sans-serif;
     }
 
@@ -407,6 +605,203 @@
     .event-date span {
       color: #b11108 !important;
       text-decoration: none !important;
+    }
+
+
+
+    :root,
+    html,
+    body {
+      color-scheme: light only !important;
+      supported-color-schemes: light !important;
+      forced-color-adjust: none !important;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    .dm-text-white,
+    .news-title,
+    .news-desc {
+      color: #ffffff !important;
+    }
+
+    .dm-bg {
+      background-color: #F6EFD7 !important;
+      background-image: linear-gradient(#F6EFD7, #F6EFD7) !important;
+    }
+
+    .dm-primary-card {
+      background-color: #C76563 !important;
+      background-image: linear-gradient(#C76563, #C76563) !important;
+    }
+
+    .dm-white-card {
+      background-color: #ffffff !important;
+      background-image: linear-gradient(#ffffff, #ffffff) !important;
+    }
+
+    .dm-btn-primary {
+      background-color: #C76563 !important;
+      background-image: linear-gradient(#C76563, #C76563) !important;
+    }
+
+    .dm-text-dark {
+      color: #174E3D !important;
+    }
+
+    .dm-text-muted {
+      color: #A3A88A !important;
+    }
+
+    @media (prefers-color-scheme: dark) {
+
+      :root,
+      html,
+      body,
+      .dm-bg,
+      .email-bg {
+        background-color: #F6EFD7 !important;
+        background-image: linear-gradient(#F6EFD7, #F6EFD7) !important;
+      }
+
+      .email-container {
+        background-color: #AAAD94 !important;
+        background-image: linear-gradient(90deg, #A3A88A 0%, #AAAD94 40%, #E7CEA8 100%) !important;
+      }
+
+      .dm-primary-card,
+      .news-card,
+      .dm-btn-primary {
+        background-color: #C76563 !important;
+        background-image: linear-gradient(#C76563, #C76563) !important;
+      }
+
+      .dm-review-card {
+        border-color: #ffffff !important;
+      }
+
+      .dm-btn-primary,
+      .dm-btn-primary a {
+        border-color: #C76563 !important;
+      }
+
+      .dm-white-card {
+        background-color: #ffffff !important;
+        background-image: linear-gradient(#ffffff, #ffffff) !important;
+      }
+
+      .dm-divider {
+        background-color: #ffffff !important;
+        background-image: linear-gradient(#ffffff, #ffffff) !important;
+      }
+
+      .dm-primary-card,
+      .dm-primary-card td,
+      .dm-primary-card span,
+      .dm-primary-card strong,
+      .dm-primary-card a,
+      .dm-primary-card font,
+      .news-card,
+      .news-card td,
+      .news-card span,
+      .news-card strong,
+      .read-more-btn,
+      .read-more-btn span,
+      .footer-col,
+      .footer-col a,
+      .footer-col span,
+      .footer-col font,
+      .dm-text-white,
+      .news-title,
+      .news-desc {
+        color: #ffffff !important;
+      }
+
+      .dm-text-dark {
+        color: #174E3D !important;
+      }
+
+      .dm-border-dark {
+        border-bottom-color: #174E3D !important;
+      }
+
+      .dm-event-divider {
+        border-bottom-color: rgba(0, 0, 0, 0.12) !important;
+      }
+
+      .dm-text-muted {
+        color: #A3A88A !important;
+      }
+
+      .event-date,
+      .event-date span,
+      .event-date a {
+        color: #b11108 !important;
+      }
+    }
+
+    /* Outlook.com & Outlook App Dark Mode Locks */
+    [data-ogsb] body,
+    [data-ogsb] .dm-bg,
+    [data-ogsb] .email-bg {
+      background-color: #F6EFD7 !important;
+      background-image: linear-gradient(#F6EFD7, #F6EFD7) !important;
+    }
+
+    [data-ogsb] .email-container {
+      background-color: #AAAD94 !important;
+      background-image: linear-gradient(90deg, #A3A88A 0%, #AAAD94 40%, #E7CEA8 100%) !important;
+    }
+
+    [data-ogsb] .dm-primary-card,
+    [data-ogsb] .news-card,
+    [data-ogsb] .dm-btn-primary {
+      background-color: #C76563 !important;
+      background-image: linear-gradient(#C76563, #C76563) !important;
+    }
+
+    [data-ogsb] .dm-white-card {
+      background-color: #ffffff !important;
+      background-image: linear-gradient(#ffffff, #ffffff) !important;
+    }
+
+    [data-ogsb] .dm-divider {
+      background-color: #ffffff !important;
+      background-image: linear-gradient(#ffffff, #ffffff) !important;
+    }
+
+    [data-ogsc] .dm-primary-card,
+    [data-ogsc] .dm-primary-card td,
+    [data-ogsc] .dm-primary-card span,
+    [data-ogsc] .dm-primary-card strong,
+    [data-ogsc] .news-card,
+    [data-ogsc] .news-card td,
+    [data-ogsc] .news-card span,
+    [data-ogsc] .news-card strong,
+    [data-ogsc] .read-more-btn,
+    [data-ogsc] .read-more-btn span,
+    [data-ogsc] .footer-col,
+    [data-ogsc] .footer-col a,
+    [data-ogsc] .footer-col span,
+    [data-ogsc] .footer-col font,
+    [data-ogsc] .dm-text-white,
+    [data-ogsc] .news-title,
+    [data-ogsc] .news-desc {
+      color: #ffffff !important;
+    }
+
+    [data-ogsc] .dm-text-dark {
+      color: #174E3D !important;
+    }
+
+    [data-ogsc] .dm-text-muted {
+      color: #A3A88A !important;
+    }
+
+    [data-ogsc] .event-date,
+    [data-ogsc] .event-date span,
+    [data-ogsc] .event-date a {
+      color: #b11108 !important;
     }
 
     /* Mobile Responsive Styles - Exactly as original */
@@ -489,7 +884,8 @@
     }
   </style>
   <!--<![endif]-->
-  <center class="email-bg" style="width: 100%; background-color: #f6f9fc; padding: 40px 0">
+  <center class="email-bg dm-bg"
+    style="width: 100%; color-scheme: light only; forced-color-adjust: none; background-color: #F6EFD7; background-image: linear-gradient(#F6EFD7, #F6EFD7); padding: 40px 0">
     <!--[if (gte mso 9)|(IE)]>
       <table width="650" align="center" cellpadding="0" cellspacing="0" border="0">
         <tr>
@@ -500,8 +896,9 @@
           margin: 0 auto;
           max-width: 650px;
           width: 100%;
-          background-color: #02b2e2;
-          background: linear-gradient(90deg, #02b2e2 0%, #ffd83b 100%);
+          background-color: #AAAD94;
+          background: linear-gradient(90deg, #A3A88A 0%, #AAAD94 40%, #E7CEA8 100%);
+          background-image: linear-gradient(90deg, #A3A88A 0%, #AAAD94 40%, #E7CEA8 100%);
           border-radius: 12px;
           overflow: hidden;
           box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
@@ -510,7 +907,7 @@
       <tr>
         <td align="center" style="padding: 35px 20px 20px 20px">
           <a href="#" target="_blank" style="text-decoration: none">
-            <img src="https://bayshore.nyc3.cdn.digitaloceanspaces.com/Email_Template/image%20227.png"
+            <img src="https://bayshore.nyc3.cdn.digitaloceanspaces.com/Email_Template/Carter-Injury-Law-green-Logo.png"
               alt="Carter Injury Law Logo" width="280" class="logo-img"
               style="display: block; border: 0; max-width: 100%; height: auto" />
           </a>
@@ -544,8 +941,9 @@
       <!-- Section 3: Teal Card (Carter News) -->
       <tr>
         <td align="center" class="mobile-pad" style="padding: 0 30px 20px 30px">
-          <table border="0" cellpadding="0" cellspacing="0" width="100%" style="
-                background-color: #0090a8;
+          <table border="0" cellpadding="0" cellspacing="0" width="100%" class="dm-primary-card" style="
+                background-color: #C76563;
+                background-image: linear-gradient(#C76563, #C76563);
                 border-radius: 20px;
                 box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
               ">
@@ -554,7 +952,7 @@
                 <table border="0" cellpadding="0" cellspacing="0" width="100%">
                   <tr>
                     <td align="center" style="
-                          color: #ffffff;
+                          color: #ffffff !important;
                           font-family:
                             &quot;Kefir Demibold&quot;,
                             &quot;Kefir-DemiBold&quot;,
@@ -569,7 +967,7 @@
                   </tr>
                   <tr>
                     <td align="center" style="
-                          color: #ffffff;
+                          color: #ffffff !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 15px;
@@ -593,27 +991,27 @@
 
       <!-- Section 4: News Highlights Title -->
       <tr>
-        <td align="center" class="mobile-pad news-section-header" style="
+        <td align="center" class="mobile-pad news-section-header dm-text-dark" style="
               padding: 25px 30px 20px 30px;
-              color: #ffffff;
+              color: #174E3D !important;
               font-family:
                 &quot;Kefir Demibold&quot;, &quot;Kefir-DemiBold&quot;,
                 &quot;Kefir DemiBold&quot;, &quot;Kefir&quot;, Georgia, serif;
               font-size: 24px;
               font-weight: bold;
-              text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
             ">
           <!-- US FLAG IMAGE (CHANGE URL IF YOU WISH TO USE A CUSTOM HOSTED ASSET) -->
-          <img src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/72x72/1f1fa-1f1f8.png" alt="🇺🇸" width="28" height="28" style="vertical-align: -3px; display: inline-block; margin-right: 8px; border: 0;" />Florida &amp; National News Highlights | December 2026
-          <div style="
+          <img src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/72x72/1f1fa-1f1f8.png" alt="🇺🇸" width="28"
+            height="28" style="vertical-align: -3px; display: inline-block; margin-right: 8px; border: 0;" />Florida
+          &amp; National News Highlights | December 2026
+          <div class="dm-text-dark" style="
                 font-family:
                   &quot;Kefir Demibold&quot;, &quot;Kefir-DemiBold&quot;,
                   &quot;Kefir DemiBold&quot;, &quot;Kefir&quot;, Georgia, serif;
                 font-size: 20px;
                 font-weight: bold;
-                color: #ffffff;
+                color: #174E3D !important;
                 padding-top: 10px;
-                text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
               ">
             🌴 Florida Highlights
           </div>
@@ -627,7 +1025,8 @@
             <tr class="stack-row">
               <!-- Column 1 -->
               <td class="stack-column news-card" valign="top" width="180" style="
-                    background-color: #0090a8;
+                    background-color: #C76563;
+                    background-image: linear-gradient(#C76563, #C76563);
                     border-radius: 15px;
                     padding: 20px 15px;
                     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
@@ -636,7 +1035,7 @@
                 <table border="0" cellpadding="0" cellspacing="0" width="100%">
                   <tr>
                     <td style="
-                          color: #ffffff;
+                          color: #ffffff !important;
                           font-family:
                             &quot;Kefir Demibold&quot;,
                             &quot;Kefir-DemiBold&quot;,
@@ -652,8 +1051,9 @@
                     </td>
                   </tr>
                   <tr>
-                    <td height="1" style="
-                          background-color: #ffffff;
+                    <td height="1" class="dm-divider" style="
+                          background-color: #ffffff !important;
+                          background-image: linear-gradient(#ffffff, #ffffff);
                           font-size: 0;
                           line-height: 0;
                           padding: 0;
@@ -664,7 +1064,7 @@
                   </tr>
                   <tr>
                     <td style="
-                          color: #ffffff;
+                          color: #ffffff !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 11px;
@@ -688,7 +1088,8 @@
 
               <!-- Column 2 -->
               <td class="stack-column news-card" valign="top" width="180" style="
-                    background-color: #0090a8;
+                    background-color: #C76563;
+                    background-image: linear-gradient(#C76563, #C76563);
                     border-radius: 15px;
                     padding: 20px 15px;
                     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
@@ -697,7 +1098,7 @@
                 <table border="0" cellpadding="0" cellspacing="0" width="100%">
                   <tr>
                     <td style="
-                          color: #ffffff;
+                          color: #ffffff !important;
                           font-family:
                             &quot;Kefir Demibold&quot;,
                             &quot;Kefir-DemiBold&quot;,
@@ -713,8 +1114,9 @@
                     </td>
                   </tr>
                   <tr>
-                    <td height="1" style="
-                          background-color: #ffffff;
+                    <td height="1" class="dm-divider" style="
+                          background-color: #ffffff !important;
+                          background-image: linear-gradient(#ffffff, #ffffff);
                           font-size: 0;
                           line-height: 0;
                           padding: 0;
@@ -725,7 +1127,7 @@
                   </tr>
                   <tr>
                     <td style="
-                          color: #ffffff;
+                          color: #ffffff !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 11px;
@@ -749,7 +1151,8 @@
 
               <!-- Column 3 -->
               <td class="stack-column news-card" valign="top" width="180" style="
-                    background-color: #0090a8;
+                    background-color: #C76563;
+                    background-image: linear-gradient(#C76563, #C76563);
                     border-radius: 15px;
                     padding: 20px 15px;
                     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
@@ -758,7 +1161,7 @@
                 <table border="0" cellpadding="0" cellspacing="0" width="100%">
                   <tr>
                     <td style="
-                          color: #ffffff;
+                          color: #ffffff !important;
                           font-family:
                             &quot;Kefir Demibold&quot;,
                             &quot;Kefir-DemiBold&quot;,
@@ -774,8 +1177,9 @@
                     </td>
                   </tr>
                   <tr>
-                    <td height="1" style="
-                          background-color: #ffffff;
+                    <td height="1" class="dm-divider" style="
+                          background-color: #ffffff !important;
+                          background-image: linear-gradient(#ffffff, #ffffff);
                           font-size: 0;
                           line-height: 0;
                           padding: 0;
@@ -786,7 +1190,7 @@
                   </tr>
                   <tr>
                     <td style="
-                          color: #ffffff;
+                          color: #ffffff !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 11px;
@@ -813,7 +1217,8 @@
             <tr class="stack-row">
               <!-- Column 1 -->
               <td class="stack-column news-card" valign="top" width="257" style="
-                    background-color: #0090a8;
+                    background-color: #C76563;
+                    background-image: linear-gradient(#C76563, #C76563);
                     border-radius: 15px;
                     padding: 20px 15px;
                     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
@@ -822,7 +1227,7 @@
                 <table border="0" cellpadding="0" cellspacing="0" width="100%">
                   <tr>
                     <td style="
-                          color: #ffffff;
+                          color: #ffffff !important;
                           font-family:
                             &quot;Kefir Demibold&quot;,
                             &quot;Kefir-DemiBold&quot;,
@@ -838,8 +1243,9 @@
                     </td>
                   </tr>
                   <tr>
-                    <td height="1" style="
-                          background-color: #ffffff;
+                    <td height="1" class="dm-divider" style="
+                          background-color: #ffffff !important;
+                          background-image: linear-gradient(#ffffff, #ffffff);
                           font-size: 0;
                           line-height: 0;
                           padding: 0;
@@ -850,7 +1256,7 @@
                   </tr>
                   <tr>
                     <td style="
-                          color: #ffffff;
+                          color: #ffffff !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 11px;
@@ -875,7 +1281,8 @@
 
               <!-- Column 2 -->
               <td class="stack-column news-card" valign="top" width="257" style="
-                    background-color: #0090a8;
+                    background-color: #C76563;
+                    background-image: linear-gradient(#C76563, #C76563);
                     border-radius: 15px;
                     padding: 20px 15px;
                     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
@@ -884,7 +1291,7 @@
                 <table border="0" cellpadding="0" cellspacing="0" width="100%">
                   <tr>
                     <td style="
-                          color: #ffffff;
+                          color: #ffffff !important;
                           font-family:
                             &quot;Kefir Demibold&quot;,
                             &quot;Kefir-DemiBold&quot;,
@@ -900,8 +1307,9 @@
                     </td>
                   </tr>
                   <tr>
-                    <td height="1" style="
-                          background-color: #ffffff;
+                    <td height="1" class="dm-divider" style="
+                          background-color: #ffffff !important;
+                          background-image: linear-gradient(#ffffff, #ffffff);
                           font-size: 0;
                           line-height: 0;
                           padding: 0;
@@ -912,7 +1320,7 @@
                   </tr>
                   <tr>
                     <td style="
-                          color: #ffffff;
+                          color: #ffffff !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 11px;
@@ -921,7 +1329,11 @@
                           text-align: left;
                         " class="news-desc">
                       <strong style="color: #ffffff !important;"><span
-                          style="color: #ffffff !important; text-decoration: none !important;">📅 December 7,
+                          style="color: #ffffff !important; text-decoration: none !important;"><img
+                            src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/72x72/1f5d3.png" alt="🗓"
+                            width="13" height="13"
+                            style="vertical-align: -2px; display: inline-block; margin-right: 4px; border: 0;" />December
+                          7,
                           2026</span></strong><br /><br />
                       Americans observe Pearl Harbor Remembrance Day to honor the service members and civilians who lost
                       their lives during the attack on Pearl Harbor in 1941. Ceremonies and commemorative activities
@@ -942,7 +1354,8 @@
             <tr class="stack-row">
               <!-- Column 1 -->
               <td class="stack-column news-card" valign="top" width="257" style="
-                    background-color: #0090a8;
+                    background-color: #C76563;
+                    background-image: linear-gradient(#C76563, #C76563);
                     border-radius: 15px;
                     padding: 20px 15px;
                     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
@@ -951,7 +1364,7 @@
                 <table border="0" cellpadding="0" cellspacing="0" width="100%">
                   <tr>
                     <td style="
-                          color: #ffffff;
+                          color: #ffffff !important;
                           font-family:
                             &quot;Kefir Demibold&quot;,
                             &quot;Kefir-DemiBold&quot;,
@@ -967,8 +1380,9 @@
                     </td>
                   </tr>
                   <tr>
-                    <td height="1" style="
-                          background-color: #ffffff;
+                    <td height="1" class="dm-divider" style="
+                          background-color: #ffffff !important;
+                          background-image: linear-gradient(#ffffff, #ffffff);
                           font-size: 0;
                           line-height: 0;
                           padding: 0;
@@ -979,7 +1393,7 @@
                   </tr>
                   <tr>
                     <td style="
-                          color: #ffffff;
+                          color: #ffffff !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 11px;
@@ -988,7 +1402,11 @@
                           text-align: left;
                         " class="news-desc">
                       <strong style="color: #ffffff !important;"><span
-                          style="color: #ffffff !important; text-decoration: none !important;">📅 December 25,
+                          style="color: #ffffff !important; text-decoration: none !important;"><img
+                            src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/72x72/1f5d3.png" alt="🗓"
+                            width="13" height="13"
+                            style="vertical-align: -2px; display: inline-block; margin-right: 4px; border: 0;" />December
+                          25,
                           2026</span></strong><br /><br />
                       Christmas brings families and communities together for celebrations, traditions, charitable
                       activities, and gift-giving. Many organizations also use this season to support families in need
@@ -1005,7 +1423,8 @@
 
               <!-- Column 2 -->
               <td class="stack-column news-card" valign="top" width="257" style="
-                    background-color: #0090a8;
+                    background-color: #C76563;
+                    background-image: linear-gradient(#C76563, #C76563);
                     border-radius: 15px;
                     padding: 20px 15px;
                     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
@@ -1014,7 +1433,7 @@
                 <table border="0" cellpadding="0" cellspacing="0" width="100%">
                   <tr>
                     <td style="
-                          color: #ffffff;
+                          color: #ffffff !important;
                           font-family:
                             &quot;Kefir Demibold&quot;,
                             &quot;Kefir-DemiBold&quot;,
@@ -1030,8 +1449,9 @@
                     </td>
                   </tr>
                   <tr>
-                    <td height="1" style="
-                          background-color: #ffffff;
+                    <td height="1" class="dm-divider" style="
+                          background-color: #ffffff !important;
+                          background-image: linear-gradient(#ffffff, #ffffff);
                           font-size: 0;
                           line-height: 0;
                           padding: 0;
@@ -1042,7 +1462,7 @@
                   </tr>
                   <tr>
                     <td style="
-                          color: #ffffff;
+                          color: #ffffff !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 11px;
@@ -1051,7 +1471,11 @@
                           text-align: left;
                         " class="news-desc">
                       <strong style="color: #ffffff !important;"><span
-                          style="color: #ffffff !important; text-decoration: none !important;">📅 December 31,
+                          style="color: #ffffff !important; text-decoration: none !important;"><img
+                            src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/72x72/1f5d3.png" alt="🗓"
+                            width="13" height="13"
+                            style="vertical-align: -2px; display: inline-block; margin-right: 4px; border: 0;" />December
+                          31,
                           2026</span></strong><br /><br />
                       As 2026 comes to a close, communities across the country prepare for New Year&#39;s Eve
                       celebrations. From fireworks and public gatherings to family dinners and personal reflections,
@@ -1068,8 +1492,9 @@
       <!-- Section 7: Full Width Card (December Reminder) -->
       <tr>
         <td align="center" class="mobile-pad" style="padding: 0 30px 30px 30px">
-          <table border="0" cellpadding="0" cellspacing="0" width="100%" style="
-                background-color: #0090a8;
+          <table border="0" cellpadding="0" cellspacing="0" width="100%" class="dm-primary-card" style="
+                background-color: #C76563;
+                background-image: linear-gradient(#C76563, #C76563);
                 border-radius: 20px;
                 box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
               ">
@@ -1078,7 +1503,7 @@
                 <table border="0" cellpadding="0" cellspacing="0" width="100%">
                   <tr>
                     <td style="
-                          color: #ffffff;
+                          color: #ffffff !important;
                           font-family:
                             &quot;Kefir Demibold&quot;,
                             &quot;Kefir-DemiBold&quot;,
@@ -1092,8 +1517,9 @@
                     </td>
                   </tr>
                   <tr>
-                    <td height="1" style="
-                          background-color: #ffffff;
+                    <td height="1" class="dm-divider" style="
+                          background-color: #ffffff !important;
+                          background-image: linear-gradient(#ffffff, #ffffff);
                           font-size: 0;
                           line-height: 0;
                           padding: 0;
@@ -1104,7 +1530,7 @@
                   </tr>
                   <tr>
                     <td style="
-                          color: #ffffff;
+                          color: #ffffff !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 13px;
@@ -1126,9 +1552,9 @@
       </tr>
       <!-- Section 8: Tampa Bay Area Local Events Title -->
       <tr>
-        <td align="center" class="mobile-pad" style="
+        <td align="center" class="mobile-pad dm-text-dark" style="
               padding: 20px 30px 15px 30px;
-              color: #111111;
+              color: #174E3D !important;
               font-family:
                 &quot;Kefir Demibold&quot;, &quot;Kefir-DemiBold&quot;,
                 &quot;Kefir DemiBold&quot;, &quot;Kefir&quot;, Georgia, serif;
@@ -1145,8 +1571,8 @@
           <table border="0" cellpadding="0" cellspacing="0" width="100%">
             <!-- Event 1 -->
             <tr>
-              <td align="left" style="
-                    color: #111111;
+              <td align="left" class="dm-text-dark" style="
+                    color: #174E3D !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 15px;
@@ -1158,19 +1584,22 @@
             </tr>
             <tr>
               <td align="left" class="event-date" style="
-                    color: #b11108;
+                    color: #b11108 !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 13px;
                     font-weight: bold;
                     padding-bottom: 10px;
                   "><span
-                  style="color: #b11108 !important; text-decoration: none !important; font-family: 'Inter', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: bold;">📅
-                  December 5 | 📍 Curtis Hixon Waterfront Park, Downtown Tampa</span></td>
+                  style="color: #b11108 !important; text-decoration: none !important; font-family: 'Inter', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: bold;"><img
+                    src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/72x72/1f5d3.png" alt="🗓" width="15"
+                    height="15"
+                    style="vertical-align: -2px; display: inline-block; margin-right: 5px; border: 0;" />December 5 | 📍
+                  Curtis Hixon Waterfront Park, Downtown Tampa</span></td>
             </tr>
             <tr>
-              <td align="left" style="
-                    color: #333333;
+              <td align="left" class="dm-text-dark" style="
+                    color: #174E3D !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 13px;
@@ -1182,9 +1611,9 @@
               </td>
             </tr>
             <tr>
-              <td style="
+              <td class="dm-event-divider" style="
                     padding-bottom: 15px;
-                    border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+                    border-bottom: 1px solid rgba(0, 0, 0, 0.12) !important;
                     font-size: 0;
                     line-height: 0;
                   ">
@@ -1194,8 +1623,8 @@
 
             <!-- Event 2 -->
             <tr>
-              <td align="left" style="
-                    color: #111111;
+              <td align="left" class="dm-text-dark" style="
+                    color: #174E3D !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 15px;
@@ -1208,19 +1637,22 @@
             </tr>
             <tr>
               <td align="left" class="event-date" style="
-                    color: #b11108;
+                    color: #b11108 !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 13px;
                     font-weight: bold;
                     padding-bottom: 10px;
                   "><span
-                  style="color: #b11108 !important; text-decoration: none !important; font-family: 'Inter', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: bold;">📅
-                  December 3 | 📍 Water Street District, Tampa</span></td>
+                  style="color: #b11108 !important; text-decoration: none !important; font-family: 'Inter', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: bold;"><img
+                    src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/72x72/1f5d3.png" alt="🗓" width="15"
+                    height="15"
+                    style="vertical-align: -2px; display: inline-block; margin-right: 5px; border: 0;" />December 3 | 📍
+                  Water Street District, Tampa</span></td>
             </tr>
             <tr>
-              <td align="left" style="
-                    color: #333333;
+              <td align="left" class="dm-text-dark" style="
+                    color: #174E3D !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 13px;
@@ -1232,9 +1664,9 @@
               </td>
             </tr>
             <tr>
-              <td style="
+              <td class="dm-event-divider" style="
                     padding-bottom: 15px;
-                    border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+                    border-bottom: 1px solid rgba(0, 0, 0, 0.12) !important;
                     font-size: 0;
                     line-height: 0;
                   ">
@@ -1244,8 +1676,8 @@
 
             <!-- Event 3 -->
             <tr>
-              <td align="left" style="
-                    color: #111111;
+              <td align="left" class="dm-text-dark" style="
+                    color: #174E3D !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 15px;
@@ -1258,19 +1690,22 @@
             </tr>
             <tr>
               <td align="left" class="event-date" style="
-                    color: #b11108;
+                    color: #b11108 !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 13px;
                     font-weight: bold;
                     padding-bottom: 10px;
                   "><span
-                  style="color: #b11108 !important; text-decoration: none !important; font-family: 'Inter', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: bold;">📅
-                  December 6 | 📍 Tampa City Hall Plaza</span></td>
+                  style="color: #b11108 !important; text-decoration: none !important; font-family: 'Inter', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: bold;"><img
+                    src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/72x72/1f5d3.png" alt="🗓" width="15"
+                    height="15"
+                    style="vertical-align: -2px; display: inline-block; margin-right: 5px; border: 0;" />December 6 | 📍
+                  Tampa City Hall Plaza</span></td>
             </tr>
             <tr>
-              <td align="left" style="
-                    color: #333333;
+              <td align="left" class="dm-text-dark" style="
+                    color: #174E3D !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 13px;
@@ -1281,9 +1716,9 @@
               </td>
             </tr>
             <tr>
-              <td style="
+              <td class="dm-event-divider" style="
                     padding-bottom: 15px;
-                    border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+                    border-bottom: 1px solid rgba(0, 0, 0, 0.12) !important;
                     font-size: 0;
                     line-height: 0;
                   ">
@@ -1293,8 +1728,8 @@
 
             <!-- Event 4 -->
             <tr>
-              <td align="left" style="
-                    color: #111111;
+              <td align="left" class="dm-text-dark" style="
+                    color: #174E3D !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 15px;
@@ -1307,19 +1742,22 @@
             </tr>
             <tr>
               <td align="left" class="event-date" style="
-                    color: #b11108;
+                    color: #b11108 !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 13px;
                     font-weight: bold;
                     padding-bottom: 10px;
                   "><span
-                  style="color: #b11108 !important; text-decoration: none !important; font-family: 'Inter', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: bold;">📅
-                  December 13 | 📍 Centennial Park, Ybor City</span></td>
+                  style="color: #b11108 !important; text-decoration: none !important; font-family: 'Inter', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: bold;"><img
+                    src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/72x72/1f5d3.png" alt="🗓" width="15"
+                    height="15"
+                    style="vertical-align: -2px; display: inline-block; margin-right: 5px; border: 0;" />December 13 |
+                  📍 Centennial Park, Ybor City</span></td>
             </tr>
             <tr>
-              <td align="left" style="
-                    color: #333333;
+              <td align="left" class="dm-text-dark" style="
+                    color: #174E3D !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 13px;
@@ -1331,9 +1769,9 @@
               </td>
             </tr>
             <tr>
-              <td style="
+              <td class="dm-event-divider" style="
                     padding-bottom: 15px;
-                    border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+                    border-bottom: 1px solid rgba(0, 0, 0, 0.12) !important;
                     font-size: 0;
                     line-height: 0;
                   ">
@@ -1343,8 +1781,8 @@
 
             <!-- Event 5 -->
             <tr>
-              <td align="left" style="
-                    color: #111111;
+              <td align="left" class="dm-text-dark" style="
+                    color: #174E3D !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 15px;
@@ -1357,19 +1795,22 @@
             </tr>
             <tr>
               <td align="left" class="event-date" style="
-                    color: #b11108;
+                    color: #b11108 !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 13px;
                     font-weight: bold;
                     padding-bottom: 10px;
                   "><span
-                  style="color: #b11108 !important; text-decoration: none !important; font-family: 'Inter', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: bold;">📅
-                  December 19 | 📍 Hillsborough River, Downtown Tampa | 6:15–8:00 PM</span></td>
+                  style="color: #b11108 !important; text-decoration: none !important; font-family: 'Inter', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: bold;"><img
+                    src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/72x72/1f5d3.png" alt="🗓" width="15"
+                    height="15"
+                    style="vertical-align: -2px; display: inline-block; margin-right: 5px; border: 0;" />December 19 |
+                  📍 Hillsborough River, Downtown Tampa | 6:15–8:00 PM</span></td>
             </tr>
             <tr>
-              <td align="left" style="
-                    color: #333333;
+              <td align="left" class="dm-text-dark" style="
+                    color: #174E3D !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 13px;
@@ -1381,9 +1822,9 @@
               </td>
             </tr>
             <tr>
-              <td style="
+              <td class="dm-event-divider" style="
                     padding-bottom: 15px;
-                    border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+                    border-bottom: 1px solid rgba(0, 0, 0, 0.12) !important;
                     font-size: 0;
                     line-height: 0;
                   ">
@@ -1393,8 +1834,8 @@
 
             <!-- Event 6 -->
             <tr>
-              <td align="left" style="
-                    color: #111111;
+              <td align="left" class="dm-text-dark" style="
+                    color: #174E3D !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 15px;
@@ -1407,19 +1848,22 @@
             </tr>
             <tr>
               <td align="left" class="event-date" style="
-                    color: #b11108;
+                    color: #b11108 !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 13px;
                     font-weight: bold;
                     padding-bottom: 10px;
                   "><span
-                  style="color: #b11108 !important; text-decoration: none !important; font-family: 'Inter', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: bold;">📅
-                  December 23–27 | 📍 Straz Center for the Performing Arts, Tampa</span></td>
+                  style="color: #b11108 !important; text-decoration: none !important; font-family: 'Inter', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: bold;"><img
+                    src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/72x72/1f5d3.png" alt="🗓" width="15"
+                    height="15"
+                    style="vertical-align: -2px; display: inline-block; margin-right: 5px; border: 0;" />December 23–27
+                  | 📍 Straz Center for the Performing Arts, Tampa</span></td>
             </tr>
             <tr>
-              <td align="left" style="
-                    color: #333333;
+              <td align="left" class="dm-text-dark" style="
+                    color: #174E3D !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 13px;
@@ -1431,9 +1875,9 @@
               </td>
             </tr>
             <tr>
-              <td style="
+              <td class="dm-event-divider" style="
                     padding-bottom: 15px;
-                    border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+                    border-bottom: 1px solid rgba(0, 0, 0, 0.12) !important;
                     font-size: 0;
                     line-height: 0;
                   ">
@@ -1443,8 +1887,8 @@
 
             <!-- Event 7 -->
             <tr>
-              <td align="left" style="
-                    color: #111111;
+              <td align="left" class="dm-text-dark" style="
+                    color: #174E3D !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 15px;
@@ -1457,19 +1901,22 @@
             </tr>
             <tr>
               <td align="left" class="event-date" style="
-                    color: #b11108;
+                    color: #b11108 !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 13px;
                     font-weight: bold;
                     padding-bottom: 10px;
                   "><span
-                  style="color: #b11108 !important; text-decoration: none !important; font-family: 'Inter', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: bold;">📅
-                  Select dates through January 4, 2027 | 📍 Busch Gardens Tampa Bay</span></td>
+                  style="color: #b11108 !important; text-decoration: none !important; font-family: 'Inter', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: bold;"><img
+                    src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/72x72/1f5d3.png" alt="🗓" width="15"
+                    height="15"
+                    style="vertical-align: -2px; display: inline-block; margin-right: 5px; border: 0;" />Select dates
+                  through January 4, 2027 | 📍 Busch Gardens Tampa Bay</span></td>
             </tr>
             <tr>
-              <td align="left" style="
-                    color: #333333;
+              <td align="left" class="dm-text-dark" style="
+                    color: #174E3D !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 13px;
@@ -1481,9 +1928,9 @@
               </td>
             </tr>
             <tr>
-              <td style="
+              <td class="dm-event-divider" style="
                     padding-bottom: 15px;
-                    border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+                    border-bottom: 1px solid rgba(0, 0, 0, 0.12) !important;
                     font-size: 0;
                     line-height: 0;
                   ">
@@ -1493,8 +1940,8 @@
 
             <!-- Event 8 -->
             <tr>
-              <td align="left" style="
-                    color: #111111;
+              <td align="left" class="dm-text-dark" style="
+                    color: #174E3D !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 15px;
@@ -1507,19 +1954,22 @@
             </tr>
             <tr>
               <td align="left" class="event-date" style="
-                    color: #b11108;
+                    color: #b11108 !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 13px;
                     font-weight: bold;
                     padding-bottom: 10px;
                   "><span
-                  style="color: #b11108 !important; text-decoration: none !important; font-family: 'Inter', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: bold;">📅
-                  December 31 | 📍 Busch Gardens Tampa Bay</span></td>
+                  style="color: #b11108 !important; text-decoration: none !important; font-family: 'Inter', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: bold;"><img
+                    src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/72x72/1f5d3.png" alt="🗓" width="15"
+                    height="15"
+                    style="vertical-align: -2px; display: inline-block; margin-right: 5px; border: 0;" />December 31 |
+                  📍 Busch Gardens Tampa Bay</span></td>
             </tr>
             <tr>
-              <td align="left" style="
-                    color: #333333;
+              <td align="left" class="dm-text-dark" style="
+                    color: #174E3D !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 13px;
@@ -1530,9 +1980,9 @@
               </td>
             </tr>
             <tr>
-              <td style="
+              <td class="dm-event-divider" style="
                     padding-bottom: 15px;
-                    border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+                    border-bottom: 1px solid rgba(0, 0, 0, 0.12) !important;
                     font-size: 0;
                     line-height: 0;
                   ">
@@ -1542,8 +1992,8 @@
 
             <!-- Event 9: Closing Note -->
             <tr>
-              <td align="left" style="
-                    color: #111111;
+              <td align="left" class="dm-text-dark" style="
+                    color: #174E3D !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 15px;
@@ -1555,8 +2005,8 @@
               </td>
             </tr>
             <tr>
-              <td align="left" style="
-                    color: #333333;
+              <td align="left" class="dm-text-dark" style="
+                    color: #174E3D !important;
                     font-family:
                       &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                     font-size: 13px;
@@ -1566,7 +2016,8 @@
                 experiences, December offers plenty of opportunities to make lasting memories.<br /><br />
                 Support local businesses, enjoy community celebrations, and share the holiday spirit with the people who
                 matter most.<br /><br />
-                <span style="font-weight: bold; color: #555555;">📌 Event reminder:</span> Dates, schedules, admission
+                <span class="dm-text-dark" style="font-weight: bold; color: #174E3D !important;">📌 Event reminder:</span> Dates,
+                schedules, admission
                 requirements, and availability may change. Check official event websites before making plans.
               </td>
             </tr>
@@ -1579,8 +2030,9 @@
           <table border="0" cellpadding="0" cellspacing="0" width="100%">
             <tr class="stack-row">
               <!-- Left Card -->
-              <td class="stack-column" valign="top" width="285" style="
-                    background-color: #ffffff;
+              <td class="stack-column dm-white-card" valign="top" width="285" style="
+                    background-color: #ffffff !important;
+                    background-image: linear-gradient(#ffffff, #ffffff);
                     border-radius: 16px;
                     overflow: hidden;
                     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
@@ -1596,7 +2048,146 @@
                         target="_blank" style="text-decoration: none; display: block">
                         <img
                           src="https://www.carterinjurylaw.com/_next/image?url=%2Fassets%2Fstatic-blogs%2Ft-bone-crashes-in-florida-injuries-legal-options.webp&w=828&q=75"
-                          alt="T-Bone Crashes in Florida: Common Injuries and Legal Options" width="285"
+                          alt="T-Bone Crashes in Florida: Common Injuries and Legal Options" width="285" class="fluid"
+                          style="
+                              display: block;
+                              border: 0;
+                              width: 100%;
+                              max-width: 285px;
+                              height: 190px;
+                              overflow: hidden;
+                              height: auto;
+                              border-radius: 16px 16px 0 0;
+                            " />
+                      </a>
+                    </td>
+                  </tr>
+                  <!-- Content Area -->
+                  <tr>
+                    <td style="padding: 20px 15px">
+                      <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                        <!-- Category and Date -->
+                        <tr>
+                          <td>
+                            <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                              <tr>
+                                <td align="left" class="dm-text-muted" style="
+                                      color: #A3A88A !important;
+                                      font-family:
+                                        &quot;Inter&quot;, Helvetica, Arial,
+                                        sans-serif;
+                                      font-size: 12px;
+                                      font-weight: bold;
+                                    ">
+                                  Auto Accidents
+                                </td>
+                                <td align="right" class="dm-text-muted" style="
+                                      color: #A3A88A !important;
+                                      font-family:
+                                        &quot;Inter&quot;, Helvetica, Arial,
+                                        sans-serif;
+                                      font-size: 12px;
+                                    ">
+                                  November 22, 2026
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                        <!-- Title -->
+                        <tr>
+                          <td align="left" class="dm-text-dark" style="
+                                color: #174E3D !important;
+                                font-family:
+                                  &quot;Inter&quot;, Helvetica, Arial,
+                                  sans-serif;
+                                font-size: 16px;
+                                font-weight: bold;
+                                line-height: 22px;
+                                padding-top: 10px;
+                                padding-bottom: 10px;
+                              ">
+                            T-Bone Crashes in Florida: Common Injuries &amp; Legal Options
+                          </td>
+                        </tr>
+                        <!-- Description -->
+                        <tr>
+                          <td align="left" class="dm-text-dark" style="
+                                color: #174E3D !important;
+                                font-family:
+                                  &quot;Inter&quot;, Helvetica, Arial,
+                                  sans-serif;
+                                font-size: 13px;
+                                line-height: 18px;
+                                padding-bottom: 20px;
+                              ">
+                            Hurt in a Florida T-bone crash? See which injuries hide, how PIP and fault rules apply, and
+                            how Carter Injury Law helps. Free case review.
+                          </td>
+                        </tr>
+                        <!-- Read More Button -->
+                        <tr>
+                          <td align="left">
+                            <table border="0" cellpadding="0" cellspacing="0" style="margin: 0">
+                              <tr>
+                                <td align="center" class="dm-btn-primary" style="
+                                      background-color: #C76563;
+                                      background-image: linear-gradient(#C76563, #C76563);
+                                      border-radius: 6px;
+                                    ">
+                                  <!-- REDIRECT LINK 1 -->
+                                  <a href="https://www.carterinjurylaw.com/blog/t-bone-crashes-in-florida-common-injuries-and-legal-options"
+                                    target="_blank" style="
+                                        display: inline-block;
+                                        padding: 10px 20px;
+                                        color: #ffffff !important;
+                                        font-family:
+                                          &quot;Inter&quot;, Helvetica, Arial,
+                                          sans-serif;
+                                        font-size: 12px;
+                                        font-weight: bold;
+                                        text-decoration: none;
+                                        border-radius: 6px;
+                                        border: 1px solid #C76563 !important;
+                                      " class="read-more-btn"><span
+                                      style="color: #ffffff !important; text-decoration: none !important; font-family: 'Inter', Helvetica, Arial, sans-serif; font-size: 12px; font-weight: bold;">READ
+                                      MORE</span></a>
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+
+              <!-- Spacer -->
+              <td class="stack-spacer" width="20" style="font-size: 0; line-height: 0">
+                &nbsp;
+              </td>
+
+              <!-- Right Card -->
+              <td class="stack-column dm-white-card" valign="top" width="285" style="
+                    background-color: #ffffff !important;
+                    background-image: linear-gradient(#ffffff, #ffffff);
+                    border-radius: 16px;
+                    overflow: hidden;
+                    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+                    margin-bottom: 25px;
+                    box-sizing: border-box;
+                  ">
+                <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                  <!-- Image -->
+                  <tr>
+                    <td align="center">
+                      <!-- IMAGE 2 PATH -->
+                      <a href="https://www.carterinjurylaw.com/blog/when-does-a-medication-error-become-a-florida-malpractice-claim"
+                        target="_blank" style="text-decoration: none; display: block">
+                        <img
+                          src="https://www.carterinjurylaw.com/_next/image?url=%2Fassets%2Fstatic-blogs%2Fwhen-does-a-medication-error-become-malpractice-fl.webp&w=828&q=75"
+                          alt="When Does a Medication Error Become a Florida Malpractice Claim?" width="285"
                           class="fluid" style="
                               display: block;
                               border: 0;
@@ -1619,143 +2210,8 @@
                           <td>
                             <table border="0" cellpadding="0" cellspacing="0" width="100%">
                               <tr>
-                                <td align="left" style="
-                                      color: #999999;
-                                      font-family:
-                                        &quot;Inter&quot;, Helvetica, Arial,
-                                        sans-serif;
-                                      font-size: 12px;
-                                      font-weight: bold;
-                                    ">
-                                  Auto Accidents
-                                </td>
-                                <td align="right" style="
-                                      color: #999999;
-                                      font-family:
-                                        &quot;Inter&quot;, Helvetica, Arial,
-                                        sans-serif;
-                                      font-size: 12px;
-                                    ">
-                                  November 22, 2026
-                                </td>
-                              </tr>
-                            </table>
-                          </td>
-                        </tr>
-                        <!-- Title -->
-                        <tr>
-                          <td align="left" style="
-                                color: #111111;
-                                font-family:
-                                  &quot;Inter&quot;, Helvetica, Arial,
-                                  sans-serif;
-                                font-size: 16px;
-                                font-weight: bold;
-                                line-height: 22px;
-                                padding-top: 10px;
-                                padding-bottom: 10px;
-                              ">
-                            T-Bone Crashes in Florida: Common Injuries &amp; Legal Options
-                          </td>
-                        </tr>
-                        <!-- Description -->
-                        <tr>
-                          <td align="left" style="
-                                color: #666666;
-                                font-family:
-                                  &quot;Inter&quot;, Helvetica, Arial,
-                                  sans-serif;
-                                font-size: 13px;
-                                line-height: 18px;
-                                padding-bottom: 20px;
-                              ">
-                            Hurt in a Florida T-bone crash? See which injuries hide, how PIP and fault rules apply, and how Carter Injury Law helps. Free case review.
-                          </td>
-                        </tr>
-                        <!-- Read More Button -->
-                        <tr>
-                          <td align="left">
-                            <table border="0" cellpadding="0" cellspacing="0" style="margin: 0">
-                              <tr>
-                                <td align="center" style="
-                                      background-color: #e52424;
-                                      border-radius: 6px;
-                                    ">
-                                  <!-- REDIRECT LINK 1 -->
-                                  <a href="https://www.carterinjurylaw.com/blog/t-bone-crashes-in-florida-common-injuries-and-legal-options"
-                                    target="_blank" style="
-                                        display: inline-block;
-                                        padding: 10px 20px;
-                                        color: #ffffff;
-                                        font-family:
-                                          &quot;Inter&quot;, Helvetica, Arial,
-                                          sans-serif;
-                                        font-size: 12px;
-                                        font-weight: bold;
-                                        text-decoration: none;
-                                        border-radius: 6px;
-                                        border: 1px solid #e52424;
-                                      " class="read-more-btn"><span
-                                      style="color: #ffffff !important; text-decoration: none !important; font-family: 'Inter', Helvetica, Arial, sans-serif; font-size: 12px; font-weight: bold;">READ
-                                      MORE</span></a>
-                                </td>
-                              </tr>
-                            </table>
-                          </td>
-                        </tr>
-                      </table>
-                    </td>
-                  </tr>
-                </table>
-              </td>
-
-              <!-- Spacer -->
-              <td class="stack-spacer" width="20" style="font-size: 0; line-height: 0">
-                &nbsp;
-              </td>
-
-              <!-- Right Card -->
-              <td class="stack-column" valign="top" width="285" style="
-                    background-color: #ffffff;
-                    border-radius: 16px;
-                    overflow: hidden;
-                    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-                    margin-bottom: 25px;
-                    box-sizing: border-box;
-                  ">
-                <table border="0" cellpadding="0" cellspacing="0" width="100%">
-                  <!-- Image -->
-                  <tr>
-                    <td align="center">
-                      <!-- IMAGE 2 PATH -->
-                      <a href="https://www.carterinjurylaw.com/blog/when-does-a-medication-error-become-a-florida-malpractice-claim"
-                        target="_blank" style="text-decoration: none; display: block">
-                        <img
-                          src="https://www.carterinjurylaw.com/_next/image?url=%2Fassets%2Fstatic-blogs%2Fwhen-does-a-medication-error-become-malpractice-fl.webp&w=828&q=75"
-                          alt="When Does a Medication Error Become a Florida Malpractice Claim?" width="285" class="fluid" style="
-                              display: block;
-                              border: 0;
-                              width: 100%;
-                              max-width: 285px;
-                              height: 190px;
-                              overflow: hidden;
-                              height: auto;
-                              border-radius: 16px 16px 0 0;
-                            " />
-                      </a>
-                    </td>
-                  </tr>
-                  <!-- Content Area -->
-                  <tr>
-                    <td style="padding: 20px 15px">
-                      <table border="0" cellpadding="0" cellspacing="0" width="100%">
-                        <!-- Category and Date -->
-                        <tr>
-                          <td>
-                            <table border="0" cellpadding="0" cellspacing="0" width="100%">
-                              <tr>
-                                <td align="left" style="
-                                      color: #999999;
+                                <td align="left" class="dm-text-muted" style="
+                                      color: #A3A88A !important;
                                       font-family:
                                         &quot;Inter&quot;, Helvetica, Arial,
                                         sans-serif;
@@ -1764,8 +2220,8 @@
                                     ">
                                   Medical Malpractice
                                 </td>
-                                <td align="right" style="
-                                      color: #999999;
+                                <td align="right" class="dm-text-muted" style="
+                                      color: #A3A88A !important;
                                       font-family:
                                         &quot;Inter&quot;, Helvetica, Arial,
                                         sans-serif;
@@ -1779,8 +2235,8 @@
                         </tr>
                         <!-- Title -->
                         <tr>
-                          <td align="left" style="
-                                color: #111111;
+                          <td align="left" class="dm-text-dark" style="
+                                color: #174E3D !important;
                                 font-family:
                                   &quot;Inter&quot;, Helvetica, Arial,
                                   sans-serif;
@@ -1795,8 +2251,8 @@
                         </tr>
                         <!-- Description -->
                         <tr>
-                          <td align="left" style="
-                                color: #666666;
+                          <td align="left" class="dm-text-dark" style="
+                                color: #174E3D !important;
                                 font-family:
                                   &quot;Inter&quot;, Helvetica, Arial,
                                   sans-serif;
@@ -1804,7 +2260,8 @@
                                 line-height: 18px;
                                 padding-bottom: 20px;
                               ">
-                            Suffered harm from a prescription mistake? Learn when a medication error qualifies as medical malpractice under Florida law and how to protect your rights.
+                            Suffered harm from a prescription mistake? Learn when a medication error qualifies as
+                            medical malpractice under Florida law and how to protect your rights.
                           </td>
                         </tr>
                         <!-- Read More Button -->
@@ -1812,8 +2269,9 @@
                           <td align="left">
                             <table border="0" cellpadding="0" cellspacing="0" style="margin: 0">
                               <tr>
-                                <td align="center" style="
-                                      background-color: #e52424;
+                                <td align="center" class="dm-btn-primary" style="
+                                      background-color: #C76563;
+                                      background-image: linear-gradient(#C76563, #C76563);
                                       border-radius: 6px;
                                     ">
                                   <!-- REDIRECT LINK 2 -->
@@ -1821,7 +2279,7 @@
                                     target="_blank" style="
                                         display: inline-block;
                                         padding: 10px 20px;
-                                        color: #ffffff;
+                                        color: #ffffff !important;
                                         font-family:
                                           &quot;Inter&quot;, Helvetica, Arial,
                                           sans-serif;
@@ -1829,7 +2287,7 @@
                                         font-weight: bold;
                                         text-decoration: none;
                                         border-radius: 6px;
-                                        border: 1px solid #e52424;
+                                        border: 1px solid #C76563 !important;
                                       " class="read-more-btn"><span
                                       style="color: #ffffff !important; text-decoration: none !important; font-family: 'Inter', Helvetica, Arial, sans-serif; font-size: 12px; font-weight: bold;">READ
                                       MORE</span></a>
@@ -1858,8 +2316,7 @@
                 overflow: hidden;
               ">
             <!-- VIDEO THUMBNAIL IMAGE (USER WILL CHANGE THIS) -->
-            <img
-              src="https://bayshore.nyc3.cdn.digitaloceanspaces.com/Email_Template/Ye2MFzNY8vU-HD.jpeg"
+            <img src="https://bayshore.nyc3.cdn.digitaloceanspaces.com/Email_Template/Ye2MFzNY8vU-HD.jpeg"
               alt="Carter Injury Law Video" width="590" height="332" class="fluid video-img" style="
                   display: block;
                   border: 0;
@@ -1905,8 +2362,8 @@
                   </tr>
                   <!-- Section Title -->
                   <tr>
-                    <td align="left" style="
-                          color: #111111;
+                    <td align="left" class="dm-text-dark dm-border-dark" style="
+                          color: #174E3D !important;
                           font-family:
                             &quot;Kefir Demibold&quot;,
                             &quot;Kefir-DemiBold&quot;,
@@ -1914,7 +2371,7 @@
                             Georgia, serif;
                           font-size: 16px;
                           font-weight: bold;
-                          border-bottom: 1px solid #111111;
+                          border-bottom: 1px solid #174E3D !important;
                           padding-bottom: 5px;
                           margin-bottom: 10px;
                         ">
@@ -1923,8 +2380,8 @@
                   </tr>
                   <!-- Subheading -->
                   <tr>
-                    <td align="left" style="
-                          color: #111111;
+                    <td align="left" class="dm-text-dark dm-border-dark" style="
+                          color: #174E3D !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 15px;
@@ -1938,8 +2395,8 @@
                   </tr>
                   <!-- Intro -->
                   <tr>
-                    <td align="left" style="
-                          color: #333333;
+                    <td align="left" class="dm-text-dark dm-border-dark" style="
+                          color: #174E3D !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 13px;
@@ -1953,8 +2410,8 @@
                   </tr>
                   <!-- Ingredients -->
                   <tr>
-                    <td align="left" style="
-                          color: #111111;
+                    <td align="left" class="dm-text-dark dm-border-dark" style="
+                          color: #174E3D !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 13px;
@@ -1965,8 +2422,8 @@
                     </td>
                   </tr>
                   <tr>
-                    <td align="left" style="
-                          color: #333333;
+                    <td align="left" class="dm-text-dark dm-border-dark" style="
+                          color: #174E3D !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 13px;
@@ -1988,8 +2445,8 @@
 
                   <!-- Directions -->
                   <tr>
-                    <td align="left" style="
-                          color: #111111;
+                    <td align="left" class="dm-text-dark dm-border-dark" style="
+                          color: #174E3D !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 13px;
@@ -2000,8 +2457,8 @@
                     </td>
                   </tr>
                   <tr>
-                    <td align="left" style="
-                          color: #333333;
+                    <td align="left" class="dm-text-dark dm-border-dark" style="
+                          color: #174E3D !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 13px;
@@ -2025,8 +2482,8 @@
 
                   <!-- Kitchen Tip -->
                   <tr>
-                    <td align="left" style="
-                          color: #111111;
+                    <td align="left" class="dm-text-dark dm-border-dark" style="
+                          color: #174E3D !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 13px;
@@ -2037,8 +2494,8 @@
                     </td>
                   </tr>
                   <tr>
-                    <td align="left" style="
-                          color: #333333;
+                    <td align="left" class="dm-text-dark dm-border-dark" style="
+                          color: #174E3D !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 13px;
@@ -2052,8 +2509,8 @@
 
                   <!-- Conclusion -->
                   <tr>
-                    <td align="left" style="
-                          color: #111111;
+                    <td align="left" class="dm-text-dark dm-border-dark" style="
+                          color: #174E3D !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 13px;
@@ -2064,8 +2521,8 @@
                     </td>
                   </tr>
                   <tr>
-                    <td align="left" style="
-                          color: #333333;
+                    <td align="left" class="dm-text-dark dm-border-dark" style="
+                          color: #174E3D !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 13px;
@@ -2108,8 +2565,8 @@
 
                   <!-- Section Title -->
                   <tr>
-                    <td align="left" style="
-                          color: #111111;
+                    <td align="left" class="dm-text-dark dm-border-dark" style="
+                          color: #174E3D !important;
                           font-family:
                             &quot;Kefir Demibold&quot;,
                             &quot;Kefir-DemiBold&quot;,
@@ -2117,7 +2574,7 @@
                             Georgia, serif;
                           font-size: 16px;
                           font-weight: bold;
-                          border-bottom: 1px solid #111111;
+                          border-bottom: 1px solid #174E3D !important;
                           padding-bottom: 5px;
                           margin-bottom: 10px;
                         ">
@@ -2127,8 +2584,8 @@
 
                   <!-- Cocktail Name -->
                   <tr>
-                    <td align="left" style="
-                          color: #111111;
+                    <td align="left" class="dm-text-dark dm-border-dark" style="
+                          color: #174E3D !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 15px;
@@ -2143,8 +2600,8 @@
 
                   <!-- Intro -->
                   <tr>
-                    <td align="left" style="
-                          color: #333333;
+                    <td align="left" class="dm-text-dark dm-border-dark" style="
+                          color: #174E3D !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 13px;
@@ -2159,8 +2616,8 @@
 
                   <!-- Ingredients -->
                   <tr>
-                    <td align="left" style="
-                          color: #111111;
+                    <td align="left" class="dm-text-dark dm-border-dark" style="
+                          color: #174E3D !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 13px;
@@ -2171,8 +2628,8 @@
                     </td>
                   </tr>
                   <tr>
-                    <td align="left" style="
-                          color: #333333;
+                    <td align="left" class="dm-text-dark dm-border-dark" style="
+                          color: #174E3D !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 13px;
@@ -2193,8 +2650,8 @@
 
                   <!-- Directions -->
                   <tr>
-                    <td align="left" style="
-                          color: #111111;
+                    <td align="left" class="dm-text-dark dm-border-dark" style="
+                          color: #174E3D !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 13px;
@@ -2205,8 +2662,8 @@
                     </td>
                   </tr>
                   <tr>
-                    <td align="left" style="
-                          color: #333333;
+                    <td align="left" class="dm-text-dark dm-border-dark" style="
+                          color: #174E3D !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 13px;
@@ -2224,8 +2681,8 @@
 
                   <!-- Mocktail Option -->
                   <tr>
-                    <td align="left" style="
-                          color: #111111;
+                    <td align="left" class="dm-text-dark dm-border-dark" style="
+                          color: #174E3D !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 13px;
@@ -2236,8 +2693,8 @@
                     </td>
                   </tr>
                   <tr>
-                    <td align="left" style="
-                          color: #333333;
+                    <td align="left" class="dm-text-dark dm-border-dark" style="
+                          color: #174E3D !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 13px;
@@ -2252,8 +2709,8 @@
 
                   <!-- Cheers -->
                   <tr>
-                    <td align="left" style="
-                          color: #111111;
+                    <td align="left" class="dm-text-dark dm-border-dark" style="
+                          color: #174E3D !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 13px;
@@ -2264,8 +2721,8 @@
                     </td>
                   </tr>
                   <tr>
-                    <td align="left" style="
-                          color: #333333;
+                    <td align="left" class="dm-text-dark dm-border-dark" style="
+                          color: #174E3D !important;
                           font-family:
                             &quot;Inter&quot;, Helvetica, Arial, sans-serif;
                           font-size: 13px;
@@ -2293,8 +2750,8 @@
                 style="padding-bottom: 25px; box-sizing: border-box;">
                 <table border="0" cellpadding="0" cellspacing="0" width="100%">
                   <tr>
-                    <td class="review-heading" align="left" style="
-                          color: #111111;
+                    <td class="review-heading dm-text-dark" align="left" style="
+                          color: #174E3D !important;
                           font-family:
                             &quot;Kefir Demibold&quot;,
                             &quot;Kefir-DemiBold&quot;,
@@ -2318,9 +2775,11 @@
               <!-- Right Column: Facebook Review Card -->
               <td class="stack-column review-card-col" valign="top" width="300"
                 style="padding-bottom: 25px; box-sizing: border-box;">
-                <table border="0" cellpadding="0" cellspacing="0" width="100%" style="
-                      background-color: #0090a8;
-                      border: 2px solid #ffffff;
+                <table border="0" cellpadding="0" cellspacing="0" width="100%" class="dm-primary-card dm-review-card"
+                  style="
+                      background-color: #C76563;
+                      background-image: linear-gradient(#C76563, #C76563);
+                      border: 2px solid #ffffff !important;
                       border-radius: 20px;
                       border-collapse: separate !important;
                       border-spacing: 0;
@@ -2331,7 +2790,7 @@
                       <table border="0" cellpadding="0" cellspacing="0" width="100%">
                         <tr>
                           <td align="center" style="
-                                color: #ffffff;
+                                color: #ffffff !important;
                                 font-family:
                                   &quot;Kefir Demibold&quot;,
                                   &quot;Kefir-DemiBold&quot;,
@@ -2347,7 +2806,7 @@
                         </tr>
                         <tr>
                           <td align="center" style="
-                                color: #ffffff;
+                                color: #ffffff !important;
                                 font-family: Georgia, serif;
                                 font-size: 13px;
                                 line-height: 18px;
@@ -2372,8 +2831,8 @@
       <!-- Section 14: Footer Contact Info Banner (Full Width) -->
       <tr>
         <td align="center" style="padding: 0">
-          <table border="0" cellpadding="0" cellspacing="0" width="100%"
-            style="background-color: #0090a8; border-radius: 20px 20px 0 0">
+          <table border="0" cellpadding="0" cellspacing="0" width="100%" class="dm-primary-card"
+            style="background-color: #C76563; background-image: linear-gradient(#C76563, #C76563); border-radius: 20px 20px 0 0">
             <tr>
               <td style="padding: 20px 25px">
                 <table border="0" cellpadding="0" cellspacing="0" width="100%">
